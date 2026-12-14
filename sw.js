@@ -2,7 +2,7 @@
 // كل كاشات التطبيق بادئتها "egy-trade-ai-" والتحديث بيمسح كاشات التطبيق القديمة بس،
 // عشان ميمسحش كاش أي تطبيق تاني مستضاف على نفس الدومين.
 const CACHE_PREFIX = 'egy-trade-ai-';
-const CACHE = CACHE_PREFIX + 'v1';
+const CACHE = CACHE_PREFIX + 'v2';
 const ASSETS = [
   './',
   './index.html',
